@@ -18,6 +18,9 @@ Test 0 and 1 to ensure deployment
 ### Mock flight with file data
 (TODO)
 
+----
+## Launch Pad
+
 ### Start Camera
 1. Power on the RunCam
 2. Connect to phone to the WiFi (password is 1234567890)
