@@ -25,6 +25,11 @@ Test 0 and 1 to ensure deployment
 4. Start recording
 
 ### Start Airbrakes
+**START TMUX AS STATED ON LAUNCH CHECKLIST**
+
+If tmux is not active, the payload will stop running as soon as we loose connection
+the `> /dev/null` may or may not be needed. If it is, all output to stdout will
+be thrown away (but logs will still be saved to log files)
 ```bash
-python3.12 main.py
+python3.12 main.py > /dev/null
 ```
